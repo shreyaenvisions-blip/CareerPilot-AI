@@ -1,0 +1,4 @@
+Candidate: Alex Morgan
+Profile: Entry-level data analyst with project experience.
+Skills: Python, SQL, Excel, Power BI, Pandas, statistics, data visualization, communication, Git.
+Projects: Built a sales dashboard using Power BI and cleaned datasets using Python and Pandas.
