@@ -1,0 +1,104 @@
+[
+  {
+    "id": "CP-01",
+    "resume_text": "Candidate skills: python sql.",
+    "jd_text": "Required skills: python sql.",
+    "expected_score": 100,
+    "expected_missing": []
+  },
+  {
+    "id": "CP-02",
+    "resume_text": "Candidate skills: python sql.",
+    "jd_text": "Required skills: python sql excel.",
+    "expected_score": 66.67,
+    "expected_missing": [
+      "excel"
+    ]
+  },
+  {
+    "id": "CP-03",
+    "resume_text": "Candidate skills: excel power bi.",
+    "jd_text": "Required skills: excel tableau.",
+    "expected_score": 50.0,
+    "expected_missing": [
+      "tableau"
+    ]
+  },
+  {
+    "id": "CP-04",
+    "resume_text": "Candidate skills: java react.",
+    "jd_text": "Required skills: java react css.",
+    "expected_score": 66.67,
+    "expected_missing": [
+      "css"
+    ]
+  },
+  {
+    "id": "CP-05",
+    "resume_text": "Candidate skills: python pandas numpy.",
+    "jd_text": "Required skills: python pandas numpy.",
+    "expected_score": 100,
+    "expected_missing": []
+  },
+  {
+    "id": "CP-06",
+    "resume_text": "Candidate skills: communication project management.",
+    "jd_text": "Required skills: communication project management statistics.",
+    "expected_score": 66.67,
+    "expected_missing": [
+      "statistics"
+    ]
+  },
+  {
+    "id": "CP-07",
+    "resume_text": "Candidate skills: aws docker git.",
+    "jd_text": "Required skills: aws docker git.",
+    "expected_score": 100,
+    "expected_missing": []
+  },
+  {
+    "id": "CP-08",
+    "resume_text": "Candidate skills: html css javascript.",
+    "jd_text": "Required skills: html css javascript react.",
+    "expected_score": 75.0,
+    "expected_missing": [
+      "react"
+    ]
+  },
+  {
+    "id": "CP-09",
+    "resume_text": "Candidate skills: machine learning python.",
+    "jd_text": "Required skills: machine learning python statistics.",
+    "expected_score": 66.67,
+    "expected_missing": [
+      "statistics"
+    ]
+  },
+  {
+    "id": "CP-10",
+    "resume_text": "Candidate skills: langchain langgraph generative ai.",
+    "jd_text": "Required skills: langchain langgraph generative ai prompt engineering.",
+    "expected_score": 75.0,
+    "expected_missing": [
+      "prompt engineering"
+    ]
+  },
+  {
+    "id": "CP-11",
+    "resume_text": "Candidate skills: sql excel tableau.",
+    "jd_text": "Required skills: sql excel power bi tableau.",
+    "expected_score": 75.0,
+    "expected_missing": [
+      "power bi"
+    ]
+  },
+  {
+    "id": "CP-12",
+    "resume_text": "Candidate skills: fastapi rest api python.",
+    "jd_text": "Required skills: fastapi rest api python docker.",
+    "expected_score": 75.0,
+    "expected_missing": [
+      "docker"
+    ]
+  }
+]
