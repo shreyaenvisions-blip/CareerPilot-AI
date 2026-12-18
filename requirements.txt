@@ -1,0 +1,10 @@
+streamlit>=1.38,<2
+langgraph>=0.2
+langchain>=0.3
+langchain-core>=0.3
+langchain-ollama>=0.2
+langchain-mcp-adapters>=0.1
+fastmcp>=2
+langfuse>=3
+python-dotenv>=1.0
+pypdf>=5

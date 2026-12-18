@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+careerpilot_prep_sheet.md
+eval/evaluation_results.json
