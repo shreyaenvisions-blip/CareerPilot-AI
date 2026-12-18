@@ -1,3 +1,0 @@
-Role: Junior Data Analyst
-Requirements: Python, SQL, Excel, Power BI, Tableau, Pandas, statistics, data visualization, communication, Git.
-Responsibilities: Analyse business data, build dashboards, communicate insights, and collaborate with stakeholders.
